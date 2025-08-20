@@ -1,0 +1,14 @@
+<!-- res/drawable/ic_stock.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,2H4c-1,0 -2,1 -2,2v3.01c0,1.1 0.9,1.99 2,1.99h4v2.2l-1.21,4.42C8.5,16.67 9.44,17.5 10.5,17.5S12.5,16.67 12.21,15.62L11,11.22V9h4v2.2l-1.21,4.42C13.5,16.67 14.44,17.5 15.5,17.5S17.5,16.67 17.21,15.62L16,11.22V9h4c1.1,0 2,-0.9 2,-2V4C22,3 21,2 20,2z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M4,8.5h16v1.5h-16z"/>
+</vector>

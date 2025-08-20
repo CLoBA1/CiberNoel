@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="220dp"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:background="#81C784"
+
+    android:padding="20dp"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+    <!-- Contenedor circular para el logo -->
+    <FrameLayout
+        android:layout_width="98dp"
+        android:layout_height="84dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="116dp"
+            android:layout_height="84dp"
+            android:layout_gravity="center"
+            android:contentDescription="Logo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/icono_cibb" />
+
+    </FrameLayout>
+
+    <!-- Nombre con mejor tipografía -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ciber NOEL"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:fontFamily="sans-serif-medium"
+        android:shadowColor="#40000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2" />
+
+    <!-- Email con mejor presentación -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="papeleria@cybernoel.com"
+        android:textSize="20sp"
+        android:textColor="#E3F2FD"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp" />
+
+</LinearLayout>

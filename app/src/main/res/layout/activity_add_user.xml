@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical">
+
+<!-- AppBar con estilo consistente -->
+<com.google.android.material.appbar.AppBarLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/green_pastel"
+android:elevation="4dp">
+
+<androidx.appcompat.widget.Toolbar
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@color/green_pastel"
+    app:title="Agregar Usuario"
+    app:titleTextColor="@android:color/white" />
+
+</com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Contenido principal -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="24dp">
+
+<!-- Título con icono -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:layout_marginBottom="24dp">
+
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_user_svg"
+    android:layout_marginEnd="8dp"
+    app:tint="@color/green_pastel" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agregar Usuario"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_text"
+    android:fontFamily="sans-serif-medium" />
+
+</LinearLayout>
+
+<!-- Campos de edición con iconos -->
+
+<!-- Nombre de Usuario -->
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:startIconDrawable="@drawable/ic_users"
+app:startIconTint="@color/green_pastel"
+app:boxStrokeColor="@color/green_pastel"
+app:hintTextColor="@color/green_pastel">
+
+<com.google.android.material.textfield.TextInputEditText
+    android:id="@+id/editTextAddUsername"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Nombre de Usuario"
+    android:inputType="textPersonName" />
+
+</com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Email -->
+<com.google.android.material.textfield.TextInputLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginBottom="16dp"
+app:startIconDrawable="@drawable/ic_email"
+    app:startIconTint="@color/green_pastel"
+    app:boxStrokeColor="@color/green_pastel"
+    app:hintTextColor="@color/green_pastel">
+
+<com.google.android.material.textfield.TextInputEditText
+android:id="@+id/editTextAddEmail"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Email"
+android:inputType="textEmailAddress" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Contraseña -->
+<com.google.android.material.textfield.TextInputLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginBottom="16dp"
+app:startIconDrawable="@drawable/ic_password_svg"
+    app:startIconTint="@color/green_pastel"
+    app:boxStrokeColor="@color/green_pastel"
+    app:hintTextColor="@color/green_pastel"
+    app:endIconMode="password_toggle"
+    app:endIconTint="@color/secondary_text">
+
+<com.google.android.material.textfield.TextInputEditText
+android:id="@+id/editTextAddPassword"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Contraseña"
+android:inputType="textPassword" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Rol -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:layout_marginBottom="24dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Rol"
+    android:textSize="16sp"
+    android:textStyle="bold"
+android:textColor="@color/primary_text"
+android:layout_marginBottom="8dp"
+android:drawableStart="@drawable/ic_role"
+android:drawableTint="@color/green_pastel"
+android:drawablePadding="8dp" />
+
+<Spinner
+    android:id="@+id/spinnerAddRole"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:entries="@array/roles_array"
+    android:padding="12dp"
+    android:background="@drawable/spinner_background" />
+
+</LinearLayout>
+
+    <!-- Botones de Acción con estilo coherente -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="horizontal"
+android:layout_marginTop="16dp">
+
+<!-- Botón Cancelar -->
+<Button
+    android:id="@+id/buttonCancelAdd"
+    android:layout_width="0dp"
+    android:layout_height="56dp"
+android:layout_weight="1"
+android:layout_marginEnd="8dp"
+android:backgroundTint="@color/green_pastel_light"
+android:text="Cancelar"
+android:textColor="@color/primary_text"
+android:textSize="16sp"
+android:drawableStart="@drawable/ic_delivery"
+android:drawableTint="@color/primary_text"
+android:drawablePadding="8dp"
+android:paddingStart="16dp"
+android:paddingEnd="16dp" />
+
+<!-- Botón Guardar -->
+<Button
+    android:id="@+id/buttonSaveUser"
+    android:layout_width="0dp"
+    android:layout_height="56dp"
+android:layout_weight="1"
+android:layout_marginStart="8dp"
+android:backgroundTint="@color/green_pastel"
+android:text="Guardar"
+android:textColor="@android:color/white"
+android:textSize="16sp"
+android:drawableStart="@drawable/ic_save"
+android:drawableTint="@android:color/white"
+android:drawablePadding="8dp"
+android:paddingStart="16dp"
+android:paddingEnd="16dp" />
+
+</LinearLayout>
+
+    </LinearLayout>
+
+    </LinearLayout>
+
+    </ScrollView>
